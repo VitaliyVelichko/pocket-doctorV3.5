@@ -1,0 +1,44 @@
+[
+  {
+    "type": "steps",
+    "value": 7200,
+    "unit": "count",
+    "ts": 1755121357,
+    "source": "Apple Health"
+  },
+  {
+    "type": "heart_rate",
+    "value": 62,
+    "unit": "bpm",
+    "ts": 1755124957,
+    "source": "Apple Health"
+  },
+  {
+    "type": "sleep",
+    "value": 420,
+    "unit": "minutes",
+    "ts": 1755164557,
+    "source": "Apple Health"
+  },
+  {
+    "type": "hrv",
+    "value": 48,
+    "unit": "ms",
+    "ts": 1755142957,
+    "source": "Apple Health"
+  },
+  {
+    "type": "spo2",
+    "value": 96,
+    "unit": "%",
+    "ts": 1755146557,
+    "source": "Garmin"
+  },
+  {
+    "type": "vo2max",
+    "value": 41,
+    "unit": "ml/kg/min",
+    "ts": 1755150157,
+    "source": "Garmin"
+  }
+]

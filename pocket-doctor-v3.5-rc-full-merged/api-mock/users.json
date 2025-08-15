@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": "u_a906bbebae",
+      "email": "test@example.com",
+      "name": "Demo User",
+      "salt": "99f053cfd6327eae",
+      "created_at": 1755186157,
+      "settings": {
+        "lang": "uk",
+        "darkMode": true,
+        "units": "metric",
+        "tz": "Europe/Kyiv"
+      },
+      "consents": {
+        "health_sources": true,
+        "email_reports": true,
+        "share_usage_analytics": false,
+        "ai_analysis": true
+      },
+      "profile": {
+        "sex": "male",
+        "birthDate": "1990-04-03"
+      },
+      "password_hash": "c6b657637a8de85a46fed4debf0b560c10eef67d0bf266b515dcc41f82894e76"
+    }
+  ]
+}

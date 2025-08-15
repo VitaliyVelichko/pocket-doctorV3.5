@@ -1,0 +1,29 @@
+{
+  "rules": [
+    {
+      "id": "cbc-yearly",
+      "title": "ОАК (щороку)",
+      "sex": "any",
+      "age_min": 18,
+      "age_max": 120,
+      "interval_days": 365
+    },
+    {
+      "id": "lipids-5y",
+      "title": "Ліпідограма (5 років)",
+      "sex": "any",
+      "age_min": 20,
+      "age_max": 120,
+      "interval_days": 1825
+    },
+    {
+      "id": "a1c-risk",
+      "title": "HbA1c (за ризиком)",
+      "sex": "any",
+      "age_min": 30,
+      "age_max": 120,
+      "interval_days": 730,
+      "conditional": "risk_factors"
+    }
+  ]
+}

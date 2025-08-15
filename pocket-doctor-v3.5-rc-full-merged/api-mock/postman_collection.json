@@ -1,0 +1,180 @@
+{
+  "info": {
+    "name": "Pocket Doctor V2.8 FULL",
+    "_postman_id": "0",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://localhost:8000"
+    },
+    {
+      "key": "token",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "auth-login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\": \"test@example.com\", \"password\": \"demo1234\"}"
+        },
+        "url": "{{base}}/v1/auth/login"
+      }
+    },
+    {
+      "name": "import-sample events",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "[{\"type\": \"steps\", \"value\": 7200, \"unit\": \"count\", \"ts\": 1755121357, \"source\": \"Apple Health\"}, {\"type\": \"heart_rate\", \"value\": 62, \"unit\": \"bpm\", \"ts\": 1755124957, \"source\": \"Apple Health\"}, {\"type\": \"sleep\", \"value\": 420, \"unit\": \"minutes\", \"ts\": 1755164557, \"source\": \"Apple Health\"}, {\"type\": \"hrv\", \"value\": 48, \"unit\": \"ms\", \"ts\": 1755142957, \"source\": \"Apple Health\"}, {\"type\": \"spo2\", \"value\": 96, \"unit\": \"%\", \"ts\": 1755146557, \"source\": \"Garmin\"}, {\"type\": \"vo2max\", \"value\": 41, \"unit\": \"ml/kg/min\", \"ts\": 1755150157, \"source\": \"Garmin\"}]"
+        },
+        "url": "{{base}}/v2/import/applehealth"
+      }
+    },
+    {
+      "name": "daily-overview",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "url": "{{base}}/v2/daily/overview"
+      }
+    },
+    {
+      "name": "twin-simulate",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"weeks\": 8, \"plus_walk_min_per_day\": 30, \"weight_change_percent\": -5, \"meditation_days_per_week\": 4, \"sleep_schedule_shift_min\": -30}"
+        },
+        "url": "{{base}}/v2/twin/simulate"
+      }
+    },
+    {
+      "name": "longevity-score",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"labs\": {\"LDL\": {\"value\": 148}, \"HDL\": {\"value\": 42}, \"HbA1c\": {\"value\": 6.2}, \"CRP\": {\"value\": 3.2}}, \"metrics\": {\"hrv\": 48, \"vo2max\": 41, \"sleep_h\": 7.0}}"
+        },
+        "url": "{{base}}/v2/longevity/score"
+      }
+    },
+    {
+      "name": "risk-radar",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "url": "{{base}}/v2/risk/radar?window_days=14"
+      }
+    },
+    {
+      "name": "nutrition-estimate",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"description\": \"\\u0411\\u0456\\u043b\\u0438\\u0439 \\u0440\\u0438\\u0441 200\\u0433, \\u043a\\u0443\\u0440\\u043a\\u0430 150\\u0433, \\u0441\\u0430\\u043b\\u0430\\u0442 100\\u0433, \\u0441\\u0456\\u043a \\u0430\\u043f\\u0435\\u043b\\u044c\\u0441\\u0438\\u043d\\u043e\\u0432\\u0438\\u0439 200\\u043c\\u043b\"}"
+        },
+        "url": "{{base}}/v3/nutrition/estimate"
+      }
+    },
+    {
+      "name": "cardio-guardian",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "url": "{{base}}/v3/cardio/guardian/check"
+      }
+    },
+    {
+      "name": "coach-chat",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"message\": \"\\u0425\\u043e\\u0447\\u0443 \\u043b\\u0456\\u043f\\u0448\\u0435 \\u0441\\u043f\\u0430\\u0442\\u0438 \\u0456 \\u0431\\u0456\\u043b\\u044c\\u0448\\u0435 \\u0440\\u0443\\u0445\\u0430\\u0442\\u0438\\u0441\\u044f, \\u0430\\u043b\\u0435 \\u0431\\u0440\\u0430\\u043a\\u0443\\u0454 \\u043c\\u043e\\u0442\\u0438\\u0432\\u0430\\u0446\\u0456\\u0457.\"}"
+        },
+        "url": "{{base}}/v3/coach/chat"
+      }
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "LDL": {
+    "loinc": "2089-1",
+    "aliases": [
+      "LDL",
+      "LDL-C",
+      "ЛПНЩ",
+      "ХС-ЛПНЩ"
+    ],
+    "units": [
+      "mg/dL",
+      "mmol/L"
+    ]
+  },
+  "HDL": {
+    "loinc": "2085-9",
+    "aliases": [
+      "HDL",
+      "ЛПВЩ"
+    ],
+    "units": [
+      "mg/dL",
+      "mmol/L"
+    ]
+  },
+  "Cholesterol": {
+    "loinc": "2093-3",
+    "aliases": [
+      "Total Cholesterol",
+      "Холестерин загальний"
+    ],
+    "units": [
+      "mg/dL",
+      "mmol/L"
+    ]
+  },
+  "Triglycerides": {
+    "loinc": "2571-8",
+    "aliases": [
+      "Тригліцериди"
+    ],
+    "units": [
+      "mg/dL",
+      "mmol/L"
+    ]
+  },
+  "Glucose": {
+    "loinc": "2345-7",
+    "aliases": [
+      "Glucose",
+      "Глюкоза"
+    ],
+    "units": [
+      "mg/dL",
+      "mmol/L"
+    ]
+  },
+  "HbA1c": {
+    "loinc": "4548-4",
+    "aliases": [
+      "HbA1c",
+      "A1c",
+      "Глікозильований гемоглобін"
+    ],
+    "units": [
+      "%"
+    ]
+  },
+  "Hemoglobin": {
+    "loinc": "718-7",
+    "aliases": [
+      "Hemoglobin",
+      "Гемоглобін"
+    ],
+    "units": [
+      "g/dL",
+      "g/L"
+    ]
+  },
+  "TSH": {
+    "loinc": "3016-3",
+    "aliases": [
+      "TSH",
+      "ТТГ"
+    ],
+    "units": [
+      "mIU/L",
+      "uIU/mL"
+    ]
+  },
+  "CRP": {
+    "loinc": "30522-7",
+    "aliases": [
+      "CRP",
+      "C-reactive protein",
+      "СРБ"
+    ],
+    "units": [
+      "mg/L"
+    ]
+  }
+}

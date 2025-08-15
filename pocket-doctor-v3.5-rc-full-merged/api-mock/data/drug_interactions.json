@@ -1,0 +1,38 @@
+[
+  {
+    "a": "warfarin",
+    "b": "ibuprofen",
+    "severity": "high",
+    "note": "↑ризик кровотеч"
+  },
+  {
+    "a": "warfarin",
+    "b": "aspirin",
+    "severity": "high",
+    "note": "↑ризик кровотеч"
+  },
+  {
+    "a": "simvastatin",
+    "b": "grapefruit",
+    "severity": "moderate",
+    "note": "↑рівень статину"
+  },
+  {
+    "a": "ssri",
+    "b": "triptan",
+    "severity": "moderate",
+    "note": "серотоніновий синдром (рідко)"
+  },
+  {
+    "a": "ace inhibitor",
+    "b": "spironolactone",
+    "severity": "moderate",
+    "note": "гіперкаліємія"
+  },
+  {
+    "a": "maoi",
+    "b": "tyramine",
+    "severity": "high",
+    "note": "гіпертонічний криз"
+  }
+]

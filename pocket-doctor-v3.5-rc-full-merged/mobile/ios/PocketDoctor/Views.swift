@@ -1,0 +1,1 @@
+import SwiftUI; @main struct AppX:App{ var body: some Scene{ WindowGroup{ Text("Pocket Doctor iOS Stub") } } }

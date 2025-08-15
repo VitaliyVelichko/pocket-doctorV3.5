@@ -1,0 +1,1 @@
+HR 108 bpm; PR 210 ms; QRS 118 ms; QTc 460 ms

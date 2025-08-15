@@ -1,0 +1,75 @@
+{
+  "sources": [
+    "WHO",
+    "USPSTF/ACS",
+    "Local"
+  ],
+  "items": [
+    {
+      "id": "cervical-hpv",
+      "title": "Цервікальний скринінг (HPV)",
+      "who_ref": "HPV DNA кожні 5–10 років із 30 років",
+      "source": "WHO",
+      "sex": "female",
+      "age_min": 30,
+      "age_max": 65,
+      "interval_days": 1825,
+      "condition": "program_available==true"
+    },
+    {
+      "id": "breast-mammo",
+      "title": "Мамографія",
+      "who_ref": "50–69 років кожні 2 роки за наявності програми",
+      "source": "WHO",
+      "sex": "female",
+      "age_min": 50,
+      "age_max": 69,
+      "interval_days": 730,
+      "condition": "program_available==true"
+    },
+    {
+      "id": "crc-fit",
+      "title": "CRC (FIT)",
+      "who_ref": "Щорічний FIT",
+      "source": "USPSTF/ACS",
+      "sex": "any",
+      "age_min": 45,
+      "age_max": 75,
+      "interval_days": 365,
+      "condition": "avg_risk==true"
+    },
+    {
+      "id": "crc-colonoscopy",
+      "title": "Колоноскопія",
+      "who_ref": "Раз на 10 років",
+      "source": "USPSTF/ACS",
+      "sex": "any",
+      "age_min": 45,
+      "age_max": 75,
+      "interval_days": 3650,
+      "condition": "avg_risk==true"
+    },
+    {
+      "id": "cbc",
+      "title": "ОАК",
+      "who_ref": "Щороку (локальний дефолт)",
+      "source": "Local",
+      "sex": "any",
+      "age_min": 0,
+      "age_max": 120,
+      "interval_days": 365,
+      "condition": "always"
+    },
+    {
+      "id": "lipid-panel",
+      "title": "Ліпідограма",
+      "who_ref": "Кожні 5 років (середній ризик)",
+      "source": "Local",
+      "sex": "any",
+      "age_min": 20,
+      "age_max": 120,
+      "interval_days": 1825,
+      "condition": "avg_risk==true"
+    }
+  ]
+}

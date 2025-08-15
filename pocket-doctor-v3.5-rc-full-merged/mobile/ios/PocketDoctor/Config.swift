@@ -1,0 +1,1 @@
+enum Config{ static let api = URL(string:"https://YOUR-CODESPACE-8080.app.github.dev")! }
